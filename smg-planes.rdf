@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:crm="http://www.cidoc-crm.org/cidoc-crm/"
+    xmlns:schema="http://schema.org/"
+    xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+  <!-- ============ TYPE DEFINITIONS ============ -->
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/types/plane">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label>Plane (tool)</rdfs:label>
+    <skos:prefLabel>plane</skos:prefLabel>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/types/moulding-plane">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
+    <rdfs:label>Moulding plane</rdfs:label>
+    <skos:broader rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+  </rdf:Description>
+
+  <!-- ============ MAKERS ============ -->
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/people/george-adams">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E21_Person"/>
+    <rdfs:label>George Adams</rdfs:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/people/cj-hampton">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    <rdfs:label>C. &amp; J. Hampton Ltd</rdfs:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/people/stanley-tools">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    <rdfs:label>Stanley Tools</rdfs:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/people/varvill-sons">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    <rdfs:label>Varvill &amp; Sons</rdfs:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/people/w-dibb">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    <rdfs:label>W Dibb</rdfs:label>
+  </rdf:Description>
+
+  <!-- ============ MATERIALS ============ -->
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/materials/wood">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    <rdfs:label>wood (unidentified)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/materials/metal">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    <rdfs:label>metal (unknown)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/materials/mahogany">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    <rdfs:label>mahogany</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/materials/cast-iron">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    <rdfs:label>cast iron</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/materials/rosewood">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    <rdfs:label>rosewood</rdfs:label>
+  </rdf:Description>
+
+  <!-- ============ OBJECT INSTANCES (E22 Human-Made Object) ============ -->
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co530253">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>Wooden foreplane, 1900</rdfs:label>
+    <dc:title>Wooden foreplane, 1900</dc:title>
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+    <crm:P45_consists_of rdf:resource="https://collection.sciencemuseumgroup.org.uk/materials/wood"/>
+    <dcterms:created>1900</dcterms:created>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co530253/wooden-foreplane-1900"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co8216673">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>Smoothing plane</rdfs:label>
+    <dc:title>Smoothing plane</dc:title>
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+    <dcterms:created>1790-1819</dcterms:created>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co8216673/smoothing-plane"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co530264">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>"Record no.6" plane with instructions leaflet</rdfs:label>
+    <dc:title>"Record no.6" plane with instructions leaflet</dc:title>
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+    <crm:P45_consists_of rdf:resource="https://collection.sciencemuseumgroup.org.uk/materials/metal"/>
+    <dcterms:created>1950-1960</dcterms:created>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co530264/record-no-6-plane-with-instructions-leaflet"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co45830">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>Long trying plane without iron, dated 1792</rdfs:label>
+    <dc:title>Long trying plane without iron, dated 1792</dc:title>
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+    <dcterms:created>1972</dcterms:created>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co45830/long-trying-plane-without-iron-dated-1792"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co1928">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>Folding inclined plane</rdfs:label>
+    <dc:title>Folding inclined plane</dc:title>
+    <!-- note: this is a physics demonstration "inclined plane", not a woodworking tool -->
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+    <dcterms:created>1750</dcterms:created>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co1928/folding-inclined-plane"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co439855">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>Moulding plane used at York Carriage Works</rdfs:label>
+    <dc:title>Moulding plane, 3/4" compound profile, marked YNM (York &amp; North Midland Railway) No 28 and Varvill &amp; Son, York</dc:title>
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/moulding-plane"/>
+    <crm:P108i_was_produced_by rdf:nodeID="prod_co439855"/>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co439855/moulding-plane-used-at-york-carriage-works"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:nodeID="prod_co439855">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+    <crm:P14_carried_out_by rdf:resource="https://collection.sciencemuseumgroup.org.uk/people/varvill-sons"/>
+    <crm:P7_took_place_at rdf:resource="https://collection.sciencemuseumgroup.org.uk/places/york"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/objects/co520821">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
+    <rdfs:label>White oak plane</rdfs:label>
+    <dc:title>White oak plane, Japanese, type 'Senden Blue Seal - Kanna', 1999</dc:title>
+    <crm:P2_has_type rdf:resource="https://collection.sciencemuseumgroup.org.uk/types/plane"/>
+    <crm:P108i_was_produced_by rdf:nodeID="prod_co520821"/>
+    <dcterms:created>1999</dcterms:created>
+    <schema:url rdf:resource="https://collection.sciencemuseumgroup.org.uk/objects/co520821/white-oak-plane"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:nodeID="prod_co520821">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E12_Production"/>
+    <crm:P7_took_place_at rdf:resource="https://collection.sciencemuseumgroup.org.uk/places/japan"/>
+  </rdf:Description>
+
+  <!-- ============ PLACES ============ -->
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/places/york">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    <rdfs:label>York</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://collection.sciencemuseumgroup.org.uk/places/japan">
+    <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    <rdfs:label>Japan</rdfs:label>
+  </rdf:Description>
+
+</rdf:RDF>
